@@ -1,0 +1,13 @@
+
+{
+  "name": "Chess Academy+",
+  "short_name": "Chess Academy+",
+  "description": "L'élégance du jeu. L'excellence de l'esprit.",
+  "lang": "fr",
+"start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d17",
+  "theme_color": "#080d17"
+}
